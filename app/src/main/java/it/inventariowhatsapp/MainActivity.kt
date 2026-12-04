@@ -86,7 +86,7 @@ class MainActivity : AppCompatActivity() {
 
         codeField = EditText(this).apply {
             hint = "Codice articolo (modificabile)"
-            singleLine = true
+            maxLines = 1
             textSize = 19f
             inputType = android.text.InputType.TYPE_CLASS_TEXT or
                 android.text.InputType.TYPE_TEXT_FLAG_CAP_CHARACTERS
@@ -95,7 +95,7 @@ class MainActivity : AppCompatActivity() {
 
         quantityField = EditText(this).apply {
             hint = "Quantità"
-            singleLine = true
+            maxLines = 1
             textSize = 22f
             inputType = android.text.InputType.TYPE_CLASS_NUMBER
         }
@@ -103,7 +103,7 @@ class MainActivity : AppCompatActivity() {
 
         groupField = EditText(this).apply {
             hint = "Nome del gruppo WhatsApp preferito (promemoria)"
-            singleLine = true
+            maxLines = 1
             textSize = 14f
         }
         root.addView(groupField)
